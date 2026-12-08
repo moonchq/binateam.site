@@ -892,6 +892,8 @@ def main():
     # Personal page /me/: a standalone page with its own design. Nothing on the site links to it, it is not in
     # the sitemap, search or offline cache, and it carries noindex — it opens only by its direct address.
     shutil.copytree(os.path.join(SRC, "me"), os.path.join(OUT, "me"))
+    # /tgforyou/: a standalone animated page ("For You" button in the Telegram channel), copied as is, noindex.
+    shutil.copytree(os.path.join(SRC, "tgforyou"), os.path.join(OUT, "tgforyou"))
     files = {
         "index.html": home(),
         "products/index.html": products_page(),
