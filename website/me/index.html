@@ -222,10 +222,15 @@ h2{font:400 clamp(28px,3.8vw,50px)/1.15 var(--display);letter-spacing:0;margin:0
 .in .progress .fill{width:var(--v)}
 @media (max-width:860px){.now{grid-template-columns:1fr}}
 
-/* ---------- stack ---------- */
-.stack{display:flex;flex-wrap:wrap;gap:10px}
-.stack span{display:inline-flex;align-items:center;gap:9px;padding:12px 16px;border-radius:14px;border:1px solid var(--line);background:var(--panel);font-weight:700;font-size:15px}
-.stack span i{width:9px;height:9px;border-radius:3px}
+/* ---------- hire ---------- */
+.hire{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-top:20px;padding:26px 30px;border-radius:var(--r);border:1px solid rgba(157,139,255,.35);
+  background:radial-gradient(90% 160% at 0% 0%,rgba(157,139,255,.28),transparent 60%),radial-gradient(70% 140% at 100% 100%,rgba(94,230,255,.14),transparent 60%),var(--panel);
+  transition:transform .25s,border-color .25s,box-shadow .25s}
+.hire:hover{transform:translateY(-3px);border-color:rgba(157,139,255,.7);box-shadow:0 18px 50px -18px rgba(124,102,255,.7)}
+.hire b{display:block;font:400 clamp(20px,2.2vw,27px)/1.25 var(--display)}
+.hire small{display:block;margin-top:6px;color:var(--text-2);font-size:15px}
+.hire .btn{flex:none}
+@media (max-width:680px){.hire{flex-direction:column;align-items:flex-start;padding:24px}}
 
 /* ---------- contact ---------- */
 .contact{margin:110px 0 0;padding:clamp(36px,6vw,72px);text-align:center;border-radius:32px;
@@ -415,7 +420,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
         <div class="tags"><span>aiogram 3</span><span>SQLAlchemy</span><span>SQLite</span><span>pytest</span></div>
         <div class="links">
           <a class="go" href="https://t.me/binaupbot" target="_blank" rel="noopener"><span data-k="p6_open">Открыть бота</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.5 4.5L2.5 11.8l6.2 2.1 2.3 6.6 3.4-4.1 5.3 3.9z"/><path d="M8.7 13.9l12.8-9.4"/></svg></a>
-          <a href="https://github.com/moonchq/binamanager" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 8L4.5 12l4 4M15.5 8l4 4-4 4M13.5 5l-3 14"/></svg><span data-k="code">Код</span></a>
         </div>
       </div>
     </article>
@@ -472,29 +476,17 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
         <p class="desc" data-k="p5_d">Аукцион контейнеров с машинами внутри: гараж, VIP, Battle Pass, магазин, рефералы и админ-панель.</p>
         <div class="tags"><span>aiogram 3</span><span>PostgreSQL</span><span>Redis</span><span>Docker</span></div>
         <div class="links">
-          <a href="https://github.com/alexplaay21-crypto/auction-car" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8.5 8L4.5 12l4 4M15.5 8l4 4-4 4M13.5 5l-3 14"/></svg><span data-k="code">Код</span></a>
+          <a class="go" href="https://t.me/cargooapp" target="_blank" rel="noopener"><span data-k="p6_open">Открыть бота</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.5 4.5L2.5 11.8l6.2 2.1 2.3 6.6 3.4-4.1 5.3 3.9z"/><path d="M8.7 13.9l12.8-9.4"/></svg></a>
         </div>
       </div>
     </article>
 
   </div>
-</section>
 
-<!-- ================= STACK ================= -->
-<section id="stack">
-  <div class="sec-head rv">
-    <div><p class="kicker" data-k="stack_k">Инструменты</p><h2 data-k="stack_h">Чем пользуюсь</h2></div>
-  </div>
-  <div class="stack rv">
-    <span><i style="background:#FFD43B"></i>Python</span>
-    <span><i style="background:#5EE6FF"></i>aiogram</span>
-    <span><i style="background:#7EB4FF"></i>PostgreSQL</span>
-    <span><i style="background:#FF7AA8"></i>Redis</span>
-    <span><i style="background:#A9ADCF"></i>SQLAlchemy · Alembic</span>
-    <span><i style="background:#5EA8FF"></i>Docker</span>
-    <span><i style="background:#C9A0FF"></i>Kotlin · Android</span>
-    <span><i style="background:#EEF0FF"></i>git</span>
-  </div>
+  <a class="hire rv" href="https://t.me/alexpley" target="_blank" rel="noopener">
+    <span><b data-k="hire_h">Хочешь свой сайт, приложение или бота?</b><small data-k="hire_p">Нажми сюда и напиши мне в Telegram.</small></span>
+    <span class="btn primary"><span data-k="hire_btn">Нажми сюда</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.5 4.5L2.5 11.8l6.2 2.1 2.3 6.6 3.4-4.1 5.3 3.9z"/><path d="M8.7 13.9l12.8-9.4"/></svg></span>
+  </a>
 </section>
 
 <!-- ================= CONTACT ================= -->
@@ -524,7 +516,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 
 </div>
 
-<script type="application/json" id="en">{"nav_how": "How I work", "nav_projects": "Projects", "nav_contact": "Contact", "eyebrow": "Open to interesting projects", "hello": "Hi, I'm", "h1": "I build bots<br><span class=\"grad\">and apps.<\/span>", "lead": "Telegram bots with databases and Android apps. <b>From idea to release, I do it all myself.<\/b>", "see_projects": "See projects", "write_tg": "Message on Telegram", "chip1": "released", "chip2": "chat manager", "chip3": "stack", "st1": "finished projects: a chat manager and a game in Telegram, an Android app", "st2": "platforms: Telegram and Android", "st3": "developer. Architecture, code, database, tests and release", "how_h": "The full development cycle", "how_p": "I build the whole product: from architecture and the database to release.", "how1_h": "A solid foundation", "how1_p1": "Before a release everything goes through tests, the database changes through migrations, and the server starts in Docker with one command.", "how1_p2": "Not weekend scripts: <b>databases, migrations, Redis, admin panels, Docker for the server.<\/b>", "how2_h": "Systems, not scripts", "how2_p": "In Car Auction the bot, PostgreSQL, Redis, migrations and the admin panel work together as one system.", "how3_h": "From idea to release", "how3_p": "I design, build, test and ship it all myself. sBoard is already out and ready to install.", "proj_h": "What I’ve built", "s_live": "Released", "s_done": "Done", "s_run": "Live", "p6_w": "Telegram chat manager", "p6_d": "A bot that looks after a group: required subscription, anti-flood with a CAPTCHA, anti-ads. Moderation with plain words: mute, ban, warn with a term and a reason. Ranks, custom rights, a log, reports and /all.", "p6_open": "Open the bot", "code": "Code", "p4_w": "Android app", "p4_d": "A keyboard and the sPass password manager in one app.", "p4_enc": "encryption", "p4_site": "App website", "p5_w": "Telegram game", "p5_d": "An auction of containers with cars inside: garage, VIP, Battle Pass, shop, referrals and an admin panel.", "stack_k": "Tools", "stack_h": "What I use", "c_h": "Got an idea? Let’s talk", "c_p": "Telegram bots and Android apps. Message me, I reply fast.", "vk": "VK", "mail": "Email", "foot": "Telegram bots and Android apps"}</script>
+<script type="application/json" id="en">{"nav_how": "How I work", "nav_projects": "Projects", "nav_contact": "Contact", "eyebrow": "Open to interesting projects", "hello": "Hi, I'm", "h1": "I build bots<br><span class=\"grad\">and apps.<\/span>", "lead": "Telegram bots with databases and Android apps. <b>From idea to release, I do it all myself.<\/b>", "see_projects": "See projects", "write_tg": "Message on Telegram", "chip1": "released", "chip2": "chat manager", "chip3": "stack", "st1": "finished projects: a chat manager and a game in Telegram, an Android app", "st2": "platforms: Telegram and Android", "st3": "developer. Architecture, code, database, tests and release", "how_h": "The full development cycle", "how_p": "I build the whole product: from architecture and the database to release.", "how1_h": "A solid foundation", "how1_p1": "Before a release everything goes through tests, the database changes through migrations, and the server starts in Docker with one command.", "how1_p2": "Not weekend scripts: <b>databases, migrations, Redis, admin panels, Docker for the server.<\/b>", "how2_h": "Systems, not scripts", "how2_p": "In Car Auction the bot, PostgreSQL, Redis, migrations and the admin panel work together as one system.", "how3_h": "From idea to release", "how3_p": "I design, build, test and ship it all myself. sBoard is already out and ready to install.", "proj_h": "What I’ve built", "s_live": "Released", "s_done": "Done", "s_run": "Live", "p6_w": "Telegram chat manager", "p6_d": "A bot that looks after a group: required subscription, anti-flood with a CAPTCHA, anti-ads. Moderation with plain words: mute, ban, warn with a term and a reason. Ranks, custom rights, a log, reports and /all.", "p6_open": "Open the bot", "hire_h": "Want your own website, app or bot?", "hire_p": "Tap here and message me on Telegram.", "hire_btn": "Tap here", "p4_w": "Android app", "p4_d": "A keyboard and the sPass password manager in one app.", "p4_enc": "encryption", "p4_site": "App website", "p5_w": "Telegram game", "p5_d": "An auction of containers with cars inside: garage, VIP, Battle Pass, shop, referrals and an admin panel.", "c_h": "Got an idea? Let’s talk", "c_p": "Telegram bots and Android apps. Message me, I reply fast.", "vk": "VK", "mail": "Email", "foot": "Telegram bots and Android apps"}</script>
 <script>
 (function () {
   document.body.classList.remove("no-js");
