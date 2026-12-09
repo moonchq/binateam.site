@@ -304,7 +304,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
     <span>Alex Moon</span>
   </a>
   <nav aria-label="Menu">
-    <a href="#how" data-k="nav_how">Как я работаю</a>
     <a href="#projects" data-k="nav_projects">Проекты</a>
     <a href="#contact" data-k="nav_contact">Контакты</a>
   </nav>
@@ -347,36 +346,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
   <div class="stat"><div class="n">1</div><p data-k="st3">разработчик. Архитектура, код, база, тесты и релиз</p></div>
 </div>
 
-<!-- ================= HOW ================= -->
-<section id="how">
-  <div class="sec-head rv">
-    <div><p class="kicker" data-k="nav_how">Как я работаю</p><h2 data-k="how_h">Полный цикл разработки</h2></div>
-    <p data-k="how_p">Делаю продукт целиком: от архитектуры и базы данных до релиза.</p>
-  </div>
-  <div class="story">
-    <div class="card big rv">
-      <div>
-        <h3 data-k="how1_h">Надёжная основа</h3>
-        <p data-k="how1_p1">Перед релизом всё проходит тесты, база меняется через миграции, а сервер поднимается в Docker одной командой.</p>
-        <p data-k="how1_p2">Проекты не на один вечер: <b>базы данных, миграции, Redis, админ-панели, Docker для сервера.</b></p>
-      </div>
-      <div class="tool-row">
-        <span class="tool">pytest</span><span class="tool">alembic upgrade head</span><span class="tool">docker compose up -d</span><span class="tool">git push</span>
-      </div>
-    </div>
-    <div class="card rv">
-      <div class="ico" style="color:var(--cyan)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7.5L12 3l8 4.5v9L12 21l-8-4.5z"/><path d="M4 7.5L12 12l8-4.5M12 12v9"/></svg></div>
-      <h3 data-k="how2_h">Системы, а не скрипты</h3>
-      <p data-k="how2_p">В Car Auction бот, PostgreSQL, Redis, миграции и админ-панель работают вместе как одна система.</p>
-    </div>
-    <div class="card rv">
-      <div class="ico" style="color:var(--rose)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></svg></div>
-      <h3 data-k="how3_h">От идеи до релиза</h3>
-      <p data-k="how3_p">Сам придумываю, пишу, тестирую и выпускаю. sBoard уже вышел и доступен для установки.</p>
-    </div>
-  </div>
-</section>
-
 <!-- ================= PROJECTS ================= -->
 <section id="projects">
   <div class="sec-head rv">
@@ -402,7 +371,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
             <rect x="74" y="80" width="190" height="34" rx="12" fill="rgba(94,230,255,.14)" stroke="rgba(94,230,255,.3)"/>
             <text x="88" y="101" fill="#9BEFFF">🔇 замучен на 1 час: флуд</text>
             <rect x="34" y="126" width="140" height="34" rx="12" fill="rgba(255,255,255,.07)"/>
-            <text x="48" y="147" fill="#A9ADCF">пд бан 5</text>
+            <text x="48" y="147" fill="#A9ADCF">доступ бан 5</text>
             <rect x="74" y="172" width="200" height="34" rx="12" fill="rgba(157,139,255,.16)" stroke="rgba(157,139,255,.32)"/>
             <text x="88" y="193" fill="#C9BEFF">✓ бан теперь с 5 ранга</text>
           </g>
@@ -416,7 +385,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
       <div class="body">
         <h3>Bina</h3>
         <p class="what" data-k="p6_w">Чат-менеджер в Telegram</p>
-        <p class="desc" data-k="p6_d">Бот следит за группой: обязательная подписка, антифлуд с капчей, антиреклама. Модерация обычными словами: мут, бан, пред со сроком и причиной. Ранги, свои права (пд), журнал, жалобы и /all.</p>
+        <p class="desc" data-k="p6_d">Бот следит за группой: обязательная подписка, антифлуд с капчей, антиреклама.</p>
         <div class="tags"><span>aiogram 3</span><span>SQLAlchemy</span><span>SQLite</span><span>pytest</span></div>
         <div class="links">
           <a class="go" href="https://t.me/binaupbot" target="_blank" rel="noopener"><span data-k="p6_open">Открыть бота</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.5 4.5L2.5 11.8l6.2 2.1 2.3 6.6 3.4-4.1 5.3 3.9z"/><path d="M8.7 13.9l12.8-9.4"/></svg></a>
@@ -473,7 +442,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
       <div class="body">
         <h3>Car Auction</h3>
         <p class="what" data-k="p5_w">Игра в Telegram</p>
-        <p class="desc" data-k="p5_d">Аукцион контейнеров с машинами внутри: гараж, VIP, Battle Pass, магазин, рефералы и админ-панель.</p>
+        <p class="desc" data-k="p5_d">Аукцион контейнеров с машинами внутри.</p>
         <div class="tags"><span>aiogram 3</span><span>PostgreSQL</span><span>Redis</span><span>Docker</span></div>
         <div class="links">
           <a class="go" href="https://t.me/cargooapp" target="_blank" rel="noopener"><span data-k="p6_open">Открыть бота</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.5 4.5L2.5 11.8l6.2 2.1 2.3 6.6 3.4-4.1 5.3 3.9z"/><path d="M8.7 13.9l12.8-9.4"/></svg></a>
@@ -516,7 +485,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
 
 </div>
 
-<script type="application/json" id="en">{"nav_how": "How I work", "nav_projects": "Projects", "nav_contact": "Contact", "eyebrow": "Open to interesting projects", "hello": "Hi, I'm", "h1": "I build bots<br><span class=\"grad\">and apps.<\/span>", "lead": "Telegram bots with databases and Android apps. <b>From idea to release, I do it all myself.<\/b>", "see_projects": "See projects", "write_tg": "Message on Telegram", "chip1": "released", "chip2": "chat manager", "chip3": "stack", "st1": "finished projects: a chat manager and a game in Telegram, an Android app", "st2": "platforms: Telegram and Android", "st3": "developer. Architecture, code, database, tests and release", "how_h": "The full development cycle", "how_p": "I build the whole product: from architecture and the database to release.", "how1_h": "A solid foundation", "how1_p1": "Before a release everything goes through tests, the database changes through migrations, and the server starts in Docker with one command.", "how1_p2": "Not weekend scripts: <b>databases, migrations, Redis, admin panels, Docker for the server.<\/b>", "how2_h": "Systems, not scripts", "how2_p": "In Car Auction the bot, PostgreSQL, Redis, migrations and the admin panel work together as one system.", "how3_h": "From idea to release", "how3_p": "I design, build, test and ship it all myself. sBoard is already out and ready to install.", "proj_h": "What I’ve built", "s_live": "Released", "s_done": "Done", "s_run": "Live", "p6_w": "Telegram chat manager", "p6_d": "A bot that looks after a group: required subscription, anti-flood with a CAPTCHA, anti-ads. Moderation with plain words: mute, ban, warn with a term and a reason. Ranks, custom rights, a log, reports and /all.", "p6_open": "Open the bot", "hire_h": "Want your own website, app or bot?", "hire_p": "Tap here and message me on Telegram.", "hire_btn": "Tap here", "p4_w": "Android app", "p4_d": "A keyboard and the sPass password manager in one app.", "p4_enc": "encryption", "p4_site": "App website", "p5_w": "Telegram game", "p5_d": "An auction of containers with cars inside: garage, VIP, Battle Pass, shop, referrals and an admin panel.", "c_h": "Got an idea? Let’s talk", "c_p": "Telegram bots and Android apps. Message me, I reply fast.", "vk": "VK", "mail": "Email", "foot": "Telegram bots and Android apps"}</script>
+<script type="application/json" id="en">{"nav_projects": "Projects", "nav_contact": "Contact", "eyebrow": "Open to interesting projects", "hello": "Hi, I'm", "h1": "I build bots<br><span class=\"grad\">and apps.<\/span>", "lead": "Telegram bots with databases and Android apps. <b>From idea to release, I do it all myself.<\/b>", "see_projects": "See projects", "write_tg": "Message on Telegram", "chip1": "released", "chip2": "chat manager", "chip3": "stack", "st1": "finished projects: a chat manager and a game in Telegram, an Android app", "st2": "platforms: Telegram and Android", "st3": "developer. Architecture, code, database, tests and release", "proj_h": "What I’ve built", "s_live": "Released", "s_done": "Done", "s_run": "Live", "p6_w": "Telegram chat manager", "p6_d": "A bot that looks after a group: required subscription, anti-flood with a CAPTCHA, anti-ads.", "p6_open": "Open the bot", "hire_h": "Want your own website, app or bot?", "hire_p": "Tap here and message me on Telegram.", "hire_btn": "Tap here", "p4_w": "Android app", "p4_d": "A keyboard and the sPass password manager in one app.", "p4_enc": "encryption", "p4_site": "App website", "p5_w": "Telegram game", "p5_d": "An auction of containers with cars inside.", "c_h": "Got an idea? Let’s talk", "c_p": "Telegram bots and Android apps. Message me, I reply fast.", "vk": "VK", "mail": "Email", "foot": "Telegram bots and Android apps"}</script>
 <script>
 (function () {
   document.body.classList.remove("no-js");
